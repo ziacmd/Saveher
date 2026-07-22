@@ -1,0 +1,6 @@
+{
+  "name": "SafeHer",
+  "description": "Secure emergency location sharing for women with discreet one-tap SOS, custom app PIN protection, and live GPS tracking history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
